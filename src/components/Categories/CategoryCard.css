@@ -1,0 +1,42 @@
+.category-card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 18px;
+  padding: 25px 15px;
+
+  text-align: center;
+
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.category-icon {
+  width: 70px;
+  height: 70px;
+
+  margin: auto;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 28px;
+}
+
+.category-card h4 {
+  margin-top: 18px;
+  font-size: 18px;
+}
+
+.category-card p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #777;
+}

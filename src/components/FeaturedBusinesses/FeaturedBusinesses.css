@@ -1,0 +1,65 @@
+.featured-businesses {
+  max-width: 1300px;
+  margin: 80px auto;
+  padding: 0 60px;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.section-subtitle {
+  color: #0b6b3a;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.section-title h2 {
+  font-size: 40px;
+  color: #222;
+}
+
+.view-all-btn {
+  border: none;
+  background: #0b6b3a;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.view-all-btn:hover {
+  background: #08542e;
+}
+
+.business-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+@media (max-width: 1100px) {
+  .business-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .business-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-businesses {
+    padding: 0 20px;
+  }
+
+  .section-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+}

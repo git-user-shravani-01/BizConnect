@@ -1,0 +1,131 @@
+.update-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+
+  background: #ffffff;
+  border: 1px solid #ececec;
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  transition: 0.3s ease;
+
+  cursor: pointer;
+
+  min-height: 165px;
+}
+
+.update-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.update-content {
+  flex: 1;
+
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.update-content h3 {
+  font-size: 18px;
+  font-weight: 700;
+
+  color: #222;
+
+  margin-bottom: 12px;
+}
+
+.update-content p {
+  font-size: 15px;
+  line-height: 1.5;
+
+  color: #555;
+
+  margin-bottom: 18px;
+}
+
+.update-badge {
+  display: inline-block;
+
+  width: fit-content;
+
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  margin-bottom: 14px;
+}
+
+/* Badge Colors */
+
+.service {
+  background: #eaf8ef;
+  color: #0b8f43;
+}
+
+.offer {
+  background: #fff2dc;
+  color: #d97706;
+}
+
+.product {
+  background: #e8f2ff;
+  color: #2563eb;
+}
+
+.update-content small {
+  color: #999;
+  font-size: 13px;
+}
+
+.update-image {
+  width: 150px;
+
+  position: relative;
+
+  flex-shrink: 0;
+}
+
+.update-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.heart-btn {
+  position: absolute;
+
+  top: 12px;
+  right: 12px;
+
+  width: 36px;
+  height: 36px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.9);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+
+  color: #666;
+
+  transition: 0.3s;
+}
+
+.heart-btn:hover {
+  background: #0b6b3a;
+  color: white;
+}

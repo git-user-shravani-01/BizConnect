@@ -1,0 +1,209 @@
+.business-banner {
+  max-width: 1350px;
+  margin: 70px auto;
+  padding: 50px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* LEFT SIDE */
+.banner-left {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 430px;
+}
+
+.owner-image {
+  width: 250px;
+  position: relative;
+  right: 18%;
+  z-index: 1;
+}
+
+/* Business Visitors Card */
+.visitors {
+  position: absolute;
+  width: 200px;
+  top: 98px;
+  left: 84%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Enquiries Card */
+.enquiries {
+  position: absolute;
+  width: 180px;
+  bottom: 72px;
+  left: 84%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.visitor-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.graph {
+  width: 50px;
+  height: 40px;
+}
+
+.card h3 {
+  margin-top: 10px;
+  font-size: 22px;
+}
+
+.avatars {
+  display: flex;
+  margin-top: 12px;
+}
+
+.avatars img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-left: -8px;
+}
+
+.avatars img:first-child {
+  margin-left: 0;
+}
+/* RIGHT SIDE */
+.banner-right {
+  flex: 1.8;
+}
+
+.banner-right h1 {
+  font-size: 58px;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.banner-right p {
+  font-size: 22px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px 35px;
+  margin-bottom: 40px;
+}
+
+.features div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.features span {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.features svg {
+  width: 22px;
+  height: 22px;
+  color: #15803d;
+  background: #e8f7ef;
+  border-radius: 50%;
+  padding: 12px;
+  flex-shrink: 0;
+  box-sizing: content-box;
+}
+
+.buttons {
+  display: flex;
+  gap: 18px;
+}
+
+.green-btn,
+.white-btn {
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.white-btn {
+  background: #fff;
+  color: #222;
+  border: 1px solid #ddd;
+  padding: 16px 34px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+@media (max-width: 992px) {
+  .business-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .business-banner {
+    padding: 25px;
+  }
+
+  .banner-right h1 {
+    font-size: 30px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .owner-image {
+    width: 230px;
+  }
+
+  .card {
+    display: none;
+  }
+}
+
+.green-btn {
+  background: #0b6b3a;
+  color: #fff;
+  border: none;
+  padding: 16px 34px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.green-btn:hover {
+  background: #09592f;
+}
